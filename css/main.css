@@ -1,0 +1,568 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Goldman:wght@400;700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Play:wght@400;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Goldman:wght@400;700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Play:wght@400;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    border: none;
+}
+.container{
+    margin: auto;
+    max-width: 1200px;
+    padding: 20px;
+}
+.header{
+    position: fixed;
+    left: 0;
+    background: black;
+    right: 0;
+    top: 0;
+
+    z-index: 1000;
+}
+@media ( max-width:1100px){
+    .container{
+    margin: auto;
+    max-width: 1100px;
+    padding: 20px;
+}
+.contact__title{
+    margin-left: 200px;
+}
+.select__title{
+    margin-left: 120px;
+}
+.select__item{
+    width: 400px;
+    /* margin-left: 40px; */
+    /* margin: 30px; */
+}
+
+.contact__text{
+    /* margin-left: 230px; */
+}
+.about__title{
+    margin-left: 150px;
+    margin-top: 100px;
+}
+.about__text{
+    margin-left: 150px;
+    /* margin-top: 50px; */
+}
+.mode__list{
+    width: 1000px;
+    margin-left: 100px;
+    /* font-size: 20px; */
+    align-items: center;
+    text-align: center;
+}
+.footer__title{
+    font-family: "Roboto";
+    font-size: 22px;
+}
+.footer__list{
+    justify-content: space-between;
+}
+.footer__link, .footer__link1{
+    margin-left: 100px;
+    font-size: 15px;
+    padding-right: 1px;
+}
+.about__img{
+    margin: 20px;
+    margin-left: 90px;
+    width: 300px;
+}
+.about__list{
+    flex-wrap: wrap;
+}
+.contact__img{
+    width:300px;
+    margin-left: 200px;
+}
+.git__item{
+    width: 400px;
+    height: 550px;
+    border-radius: 10px;
+    text-align: center;
+    padding: 10px;
+    background: white;
+    margin-left: 100px;
+}
+.git__title{
+    margin-left: 150px;
+}
+.inner__img{
+    margin-left: 100px;
+}
+.inner__item1{
+    margin-left: 20px;
+}
+}
+body{
+    background: black;
+    /* text-align: center; */
+
+}
+.header__container{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.header__list{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.header__link{
+    font-family: "Roboto";
+    transition: 0.8s ease-in-out;
+    color: white;
+}
+.header__link:hover{
+    border-bottom: 1px solid rgb(0, 162, 255);
+    font-family: "Roboto";
+    color: rgb(86, 216, 255);
+}
+.header__btn{
+    padding: 10px 20px ;
+    border-radius: 5px ;
+    background: black;
+    color: white;
+    border: 1px solid white;
+    transition: 0.5s ease-in-out;
+    font-family: "Roboto";
+}
+.header__btn:hover{
+    background: black;
+    border: 1px solid rgb(142, 223, 255);
+    color: rgb(181, 217, 255);
+    transition: 0.5s ease-in-out;
+    font-family: "Roboto";
+}
+.main__btn{
+    color: white;
+    font-family: "Roboto";
+    text-align: center;
+    background: black;
+    margin: 20px;
+    border-radius: 10px;
+    padding: 10px 20px;
+    transition:0.8s ease-in-out;
+    border: 1px solid white;
+}
+.main__btn:hover{
+    color: white;
+    background: rgb(0, 183, 255);
+    border-radius: 10px;
+    padding: 10px 20px;
+    border: 1px solid rgb(0, 195, 255);
+}
+.main__title{
+    font-family: "Roboto";
+    width: 709px;
+    text-align: center;
+    color: white;
+    font-weight: 500;
+    font-size: 70px;
+    line-height: 88px;
+    letter-spacing: 0.2px;
+    margin-left: 220px;
+}
+.main{
+    margin-top: 100px;
+    text-align: center;
+}
+.main__text{
+    color: white;
+    margin-left: 290px;
+    text-align: center;
+    margin-bottom: 50px;
+    width: 582px;
+    font-family: "Roboto";
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: 0.2px;
+    text-align: center;
+}
+.wrapper__list{
+    display: flex;
+    margin-top: 200px;
+    position: absolute;
+    /* align-items: center; */
+}
+.wrapper__img{
+    position: relative;
+    width: 500px;
+    left: 100px;
+}
+.wrapper__img2{
+    position: relative;
+    width: 500px;
+    left: -200px;
+}
+.wrapper__img1{
+    position: relative;
+    left: -80px;
+    top: -100px;
+    width: 350px;
+    transform: rotate(45deg);
+}
+.inner__container{
+    margin-top: 800px;
+}
+.inner__list{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.inner__title{
+    color: white;
+    font-family: "Roboto";
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: 0.1px;
+}
+.inner__text{
+    color: white;
+    font-family: "Roboto";
+    font-weight: 400;
+    width: 249px;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0.2px;
+    line-height: 30px;
+}
+.inner__img1{
+    margin-right: 20px;
+    margin-top: 40px;
+}
+.span1{
+    margin-top: 50px;
+}
+.git__title{
+    color: white;
+    font-family: "Roboto";
+    font-weight: 400;
+    font-size: 52px;
+    line-height: 62px;
+    margin-top: 200px;
+    text-align: center;
+    letter-spacing: 0.2px;
+}
+.git__text{
+    font-family: "Roboto";
+    font-weight: 400;
+    font-size: 20px;
+    width: 571px;
+    line-height: 30px;
+    letter-spacing: 0.2px;
+    margin-bottom: 100px;
+    margin-left: 300px;
+    text-align: center;
+    color: white;
+}
+.git__item{
+    width: 450px;
+    height: 550px;
+    border-radius: 10px;
+    text-align: center;
+    padding: 10px;
+    background: white;
+}
+.git__list{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.git__title1{
+    font-family: "Roboto";
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: 0.1px;
+    text-align: center;
+}
+.git__text1{
+    color: rgb(90, 90, 90);
+    font-family: "roboto";
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0.2px;
+    text-align: center;
+    width: 250px;
+    margin-left: 100px;
+    margin-bottom: 50px;
+}
+.git__btn1{
+    background: rgb(0, 174, 255);
+    padding: 10px 20px;
+    border-radius: 10px;
+    transition: 0.8s ease-in-out;
+    margin-bottom:30px;
+    font-family: "roboto";
+    color: white;
+}
+.git__btn1:hover{
+    background: rgb(0, 89, 255);
+    padding: 10px 20px;
+    border-radius: 10px;
+    margin-bottom:30px;
+    font-family: "roboto";
+    color: white;
+}
+.git__btn{
+    background: rgb(0, 174, 255);
+    padding: 10px 20px;
+    border-radius: 10px;
+    transition: 0.8s ease-in-out;
+    margin-bottom:0px;
+    font-family: "roboto";
+    color: white;
+}
+.git__btn:hover{
+    background: rgb(0, 89, 255);
+    padding: 10px 20px;
+    border-radius: 10px;
+    /* margin-bottom:30px; */
+    font-family: "roboto";
+    color: white;
+}
+.git__img1{
+    margin-top: 50px;
+}
+.contact__title{
+    color: white;
+    font-family: "Roboto";
+    font-weight: 400;
+    font-size: 52px;
+    line-height: 62px;
+    letter-spacing: 0.2px;
+    margin-top: 300px;
+    text-align: center;
+
+}
+.contact__text{
+    text-align: center;
+    font-family: "Roboto";
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: 0.2px;
+    text-align: center;
+    color: rgb(220, 220, 220);
+    margin-top: 50px;
+    margin-bottom: 100px;
+    width: 570px;
+    margin-left: 300px;
+}
+.contact__list{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+.contact__img{
+    border-radius: 10px;
+    border: 0.0.1px solid white;
+}
+.about__title{
+    color: white;
+    font-family: "Roboto";
+    font-weight: 400;
+    font-size: 52px;
+    text-align: center;
+    line-height: 62px;
+    letter-spacing: 0.2px;
+
+}
+.about__text{
+    color: white;
+    font-family: "Roboto";
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: 0.2px;
+    width: 570px;
+    margin-left: 300px;
+    text-align: center;
+}
+.about__list{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 100px;
+}
+.about__btn{
+    color: white;
+    font-family: "Roboto";
+    border-radius: 10px;
+    background:black ;
+    font-size: 18px;
+    text-align: center;
+    transition: 0.8s ease-in-out;
+    padding: 10px 20px;
+    margin-top: 100px;
+
+    margin-left: 520px;
+    border: 1px solid white;
+}
+.about__btn:hover{
+    color: rgb(0, 204, 255);
+    font-family: "Roboto";
+    border-radius: 10px;
+    background:black ;
+    font-size: 18px;
+    text-align: center;
+    padding: 10px 20px;
+    margin-top: 100px;
+    margin-left: 520px;
+    border: 1px solid rgb(0, 204, 255);
+}
+.select__title1{
+    color: white;
+    /* margin-left: 20px; */
+    font-family: "Roboto";
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0.2px;
+
+}
+.select__text{
+    color: white;
+    font-family: "Roboto";
+    font-weight: 400;
+    font-size: 16px;
+    width: 320px;
+    line-height: 24px;
+    letter-spacing: 0.2px;
+
+}
+.select__img{
+    margin-right: 20px;
+    padding-top: 20px;
+}
+.select__title2{
+    color: white;
+    margin-left: 70px;
+    font-family: "Roboto";
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0.2px;
+}
+.select__list{
+    /* text-align: center; */
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    display: flex;
+}
+.select__item{
+    
+    border: 1px solid white;
+    padding: 20px;
+    box-shadow: 5px 5px 5px rgb(42, 42, 42);
+    /* margin-top: 50px; */
+    border-radius: 20px;
+    margin: 20px;
+}
+.mode__list{
+    display:flex;
+    background: rgb(71, 71, 71);
+    border-radius: 20px;
+    margin-top: 100px;
+    padding: 20px;
+    justify-content: space-between;
+    color: white;
+
+}
+.mode{
+    margin-top: 100px;
+}
+.mode__title{
+    font-family: "Roboto";
+    font-weight: 400;
+    margin-bottom: 80px;
+    font-size: 52px;
+    line-height: 62px;
+    margin-left: 20px;
+    letter-spacing: 0.2px;
+}
+.mode__btn{
+    color: white;
+    padding: 20px 70px;
+    border-radius: 10px;
+    margin-left: 100px;
+    font-family: "Roboto";
+    background: rgb(0, 0, 247);
+    transition: 0.5s ease-in-out;
+}
+.mode__btn:hover{
+    color: white;
+    padding: 20px 70px;
+    border-radius: 10px;
+    margin-left: 100px;
+    font-family: "Roboto";
+    background: rgb(0, 0, 183);
+}
+.mode__img{
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 20px;
+    border-top-right-radius: 60px;
+}
+.star{
+    color: white;
+    font-size: 25px;
+    margin-right: 40px;
+}
+.footer__img1{
+    margin-right: 40px;
+}
+.footer__list{
+    display: flex;
+    margin-top: 50px;
+    justify-content: space-between;
+    align-items: center;
+}
+.select__title{
+    color: white;
+    text-align: center;
+    margin-top: 100px;
+    font-family: "Roboto"; 
+    margin-bottom: 100px;
+}
+.footer__link1{
+    color: white;
+    font-size: 20px;
+     font-family: "Roboto";
+}
+.footer__link{
+    color: white;
+
+     font-family: "Roboto";
+}
+.footer__link1:hover{
+    color: rgb(89, 153, 255);
+    /* font-size: 18px; */
+     font-family: "Roboto";
+     transition: 0.8s ease-in-out;
+}
+.footer__link:hover{
+    transition: 0.8s ease-in-out;
+    color: rgb(100, 175, 255);
+     font-family: "Roboto";
+}
+.footer__item{
+    line-height: 40px;
+}
+.footer__title{
+    font-family: "Goldman"; 
+    color: white;
+}
+.footer__img{
+    padding-right: 20px;
+}
